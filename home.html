@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>home</title>
+	</head>
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			font-family: Arial, Helvetica, sans-serif;
+			background-color: #b1aa98;
+		}
+		.header {
+			height: 100vh;
+			background: url(./img/eng.jpg) no-repeat center center/cover;
+			object-fit: cover;
+			color: #ebe5d9;
+			position: relative;
+			z-index: 10;
+		}
+		.travel {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0, 0, 0, 0.5);
+		}
+
+		.head-layout {
+			display: flex;
+			justify-content: space-around;
+			align-items: center;
+			background-color: #b1aa98;
+		}
+		nav li {
+			list-style: none;
+			display: inline-block;
+			margin: 10px 20px;
+		}
+		a {
+			text-decoration: none;
+			color: #002b4e;
+			font-weight: 700;
+		}
+		.logo {
+			width: 80px;
+			height: 80px;
+		}
+		.head-content {
+			display: grid;
+			justify-content: center;
+			align-items: center;
+			text-align: center;
+			margin-top: 200px;
+		}
+		.btn {
+			border: none;
+			padding: 10px;
+			width: 10rem;
+			justify-self: center;
+			border-radius: 5px;
+			background-color: #002b4e;
+
+			a {
+				color: #ebe5d9;
+			}
+		}
+		.continents {
+			background-color: #ebe5d9;
+			height: 100vh;
+			width: 100%;
+			justify-content: center;
+			text-align: center;
+			padding-top: 50px;
+			align-items: center;
+		}
+		.representation {
+			justify-content: center;
+			text-align: center;
+			padding-top: 50px;
+			height: 350px;
+		}
+		.card {
+			background-color: aliceblue;
+			color: #002b4e;
+			width: 20%;
+
+			padding: 20px;
+			text-align: center;
+			margin: 20px;
+			border-radius: 5px;
+			display: grid;
+			align-items: center;
+		}
+		.continent {
+			background-color: #002b4e;
+			color: #ebe5d9;
+			width: 20%;
+			height: 300px;
+			padding: 20px;
+			text-align: justify;
+			margin: 20px;
+			border-radius: 5px;
+			display: grid;
+			align-items: center;
+		}
+		.inline-layout {
+			display: flex;
+			margin: 20px;
+		}
+		.main-layout {
+			display: flex;
+			text-align: justify;
+			justify-content: center;
+			align-items: center;
+			padding: 10px;
+			margin: 20px;
+		}
+		.right-div {
+			width: 40%;
+			margin: 10px;
+		}
+		.left-div {
+			width: 30%;
+			margin: 10px;
+		}
+		.btn-withe {
+			display: inline-block;
+			border: none;
+			padding: 10px;
+			width: 8rem;
+			justify-self: center;
+			border-radius: 5px;
+			background-color: #ebe5d9;
+			margin-left: 10px;
+		}
+		.cities-layout {
+			display: grid;
+			grid-template-columns: repeat(4, 200px);
+			grid-gap: 10px;
+			justify-content: center;
+			align-items: center;
+			img {
+				width: 200px;
+				height: 200px;
+				/* object-fit: cover; */
+			}
+		}
+		.footer {
+			background-color: rgba(0, 0, 0, 0.94);
+			color: #ebe5d9;
+			padding: 10px;
+			display: flex;
+			justify-content: space-around;
+		}
+		input,
+		textarea {
+			background: none;
+
+			border: 1px solid #b1aa98;
+			padding: 10px;
+			border-radius: 5px;
+			margin: 10px;
+		}
+		.footer-layout li {
+			list-style: none;
+			line-height: 3rem;
+			a {
+				color: #b1aa98;
+			}
+		}
+	</style>
+
+	<body>
+		<header class="header">
+			<div class="travel">
+				<div class="head-layout">
+					<img class="logo" src="./img/icons8-expedia-100.png" alt="" />
+					<nav class="navbar">
+						<ul>
+							<li><a href="#home">Home</a></li>
+							<li><a href="./feedback.html"> Feedbacks</a></li>
+							<li><a href="./register.html">SignUp</a></li>
+							<li><a href="./agencies.html">Agencies</a></li>
+						</ul>
+					</nav>
+				</div>
+				<div class="head-content">
+					<small>Welcome to </small>
+					<h1>Travel Trail Agency</h1>
+					<p>
+						Your convenience in travel is our priority. <br />
+						Experience the best journeys with us and enjoy a different
+						experience.
+					</p>
+					<button class="btn">
+						<a href="./register.html">Register Now</a>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main id="home">
+			<section class="continents">
+				<h2>Continents</h2>
+				<p>Continents we have representation</p>
+				<div class="inline-layout">
+					<div class="continent">
+						<strong>🌎 Austria </strong>
+						<p>
+							📍Traveling to Australia and Oceania offers breathtaking nature,
+							stunning beaches, and unique cultures. From vibrant cities to
+							peaceful tropical islands, this region has it all.
+						</p>
+						<ul>
+							<li>Australia</li>
+							<li>New Zeeland</li>
+							<li>Fiji</li>
+							<li>Papua New Guinea</li>
+						</ul>
+					</div>
+					<div class="continent">
+						<strong>🌎 America </strong>
+						<p>
+							📍From the bustling streets of New York to the Amazon rainforest,
+							America is a land of wonders. Discover
+							unforgettable adventures across the continent.
+						</p>
+						<ul>
+							<li>United States</li>
+							<li>Canada</li>
+							<li>Mexico</li>
+							<li>Brazil</li>
+						</ul>
+					</div>
+					<div class="continent">
+						<strong>🌎 Erope </strong>
+						<p>
+							📍Europe is rich in history, iconic landmarks, and romantic cities.
+							Whether you seek culture, adventure, or relaxation, Europe is the
+							perfect destination.
+						</p>
+						<ul>
+							<li>France</li>
+							<li>Italy</li>
+							<li>Germany</li>
+							<li>United Kingdom</li>
+						</ul>
+					</div>
+					<div class="continent">
+						<strong>🌎 Asia </strong>
+						<p>
+							📍Asia is a land of contrasts—ancient temples, deep traditions, and
+							modern skylines. Every journey here is a new and unforgettable
+							experience..
+						</p>
+						<ul>
+							<li>China</li>
+							<li>Japan</li>
+							<li>India</li>
+							<li>United Arab Emirates</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+			<section class="main-layout">
+				<div class="right-div">
+					<h2>How and where we established our campaney</h2>
+					<p>
+						Our travel agency was founded in 2020 with a vision to create
+						unforgettable travel experiences. The journey began in a small
+						office in downtown Torento, where our passionate team came together
+						to share their love for travel and adventure. Recognizing a growing
+						demand for personalized travel services, we combined our extensive
+						industry knowledge with a commitment to customer satisfaction. We
+						focused on building strong relationships with local partners,
+						hotels, and tour operators, ensuring our clients receive the best
+						services at competitive prices. From our humble beginnings, we have
+						expanded our reach to include a diverse range of destinations
+						worldwide.
+					</p>
+					<p>
+						Our goal has always been to inspire and empower travelers to explore
+						new cultures and create lasting memories. Today, our agency stands
+						as a testament to our dedication, hard work, and the belief that
+						every journey is a story waiting to be told.
+					</p>
+					<button class="btn"><a href="./register.html">Register</a></button>
+					<button class="btn-withe"><a href="#contact">Contact us</a></button>
+				</div>
+				<div class="left-div">
+					<img src="./img/pto2.jpg" alt="" />
+				</div>
+			</section>
+			<section class="continents" id="continents">
+				<h3>The cities we are</h3>
+				<p>You can see some pictures of the cities we are!</p>
+				<div class="cities-layout">
+					<img src="./img/america.jpg" alt="picture" />
+					<img src="./img/brazil.jpg" alt="picture" />
+					<img src="./img/eng.jpg" alt="picture" />
+					<img src="./img/paris.jpg" alt="picture" />
+					<img src="./img/germany.jpg" alt="picture" />
+					<img src="./img/rus.jpg" alt="picture" />
+					<img src="./img/turky.jpg" alt="picture" />
+					<img src="./img/England.jpg" alt="picture" />
+				</div>
+			</section>
+			<section class="representation">
+				<h2>Our personals</h2>
+
+				<div class="inline-layout" id="personals">
+					<div class="card">
+						<strong>112 </strong>
+						<p>Our Aircrafts</p>
+					</div>
+					<div class="card">
+						<strong>48 </strong>
+						<p>Our Agencies</p>
+					</div>
+					<div class="card">
+						<strong>8000 </strong>
+						<p>Our Employers</p>
+					</div>
+					<div class="card">
+						<strong>250 </strong>
+						<p>Our Pilots</p>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="footer" id="contact">
+			<div class="footer-layout">
+				<ul>
+					<li>
+						<a href="#home">Home</a>
+					</li>
+					<li>
+						<a href="./register.html">SignUp</a>
+					</li>
+					<li>
+						<a href="#continents">Continents</a>
+					</li>
+					<li>
+						<a href="#personals">Personals</a>
+					</li>
+					<li>
+						<a href="./feedback.html">Feedbacks</a>
+					</li>
+					<li>
+						<a href="./agencies.html">Agencies</a>
+					</li>
+				</ul>
+			</div>
+			<div class="footer-layout">
+				<form action="GET">
+					<h3>Contact us</h3>
+					<input type="text" placeholder="Your Name" name="name" />
+					<input type="email" placeholder="Your Email" name="email" /> <br />
+					<textarea
+						name=""
+						id=""
+						cols="50"
+						rows="10"
+						placeholder="Your Words..."></textarea
+					><br />
+					<button type="submit" class="btn-withe"><a href="">Submit</a></button>
+				</form>
+			</div>
+		</footer>
+	</body>
+</html>

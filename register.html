@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>register</title>
+	</head>
+	<style>
+		body {
+			font-family: Arial, Helvetica, sans-serif;
+			background-color: #b1aa98;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			height: 100vh;
+		}
+
+		.form-layout {
+			display: flex;
+			justify-content: center;
+			align-items: self-end;
+			border-radius: 5px;
+			padding: 20px;
+			box-shadow: 0.01rem 0 0.4rem black;
+			
+		}
+		h3 {
+			text-align: center;
+			line-height: 100px;
+		}
+		img {
+			width: 300px;
+			height: 500px;
+		}
+		label {
+			margin-left: 10px;
+		}
+		.inp {
+			border: none;
+			padding: 10px;
+			width: 90%;
+			margin-left: 10px;
+			border-radius: 5px;
+			line-height: 20px;
+			margin-bottom: 20px;
+		}
+		.btn {
+			border: none;
+			padding: 10px;
+			width: 10rem;
+			margin-left: 10px;
+			justify-self: center;
+			border-radius: 5px;
+			background-color: #002b4e;
+			margin-top: 20px;
+			a {
+				color: #b1aa98;
+				text-decoration: none;
+			}
+		}
+		.link {
+			text-decoration: none;
+			margin: 20px;
+			padding: 10px;
+		}
+	</style>
+	<body>
+		<main class="form-layout">
+		
+				<div><img src="./img/photo_2025-08-21_14-34-45.jpg" alt="pic" /></div>
+				<div>
+					<h3>Registeration Form</h3>
+					<form action="GET">
+						<label for="name"> First Name</label> <br />
+						<input
+							class="inp"
+							type="text"
+							name="name"
+							id="name"
+							placeholder="ex: Laleh Walizadeh" />
+						<br />
+						<label for="email"> Your Email</label> <br />
+						<input class="inp" type="email" name="email" id="email" /> <br />
+						<label for="pass"> Password</label> <br />
+						<input class="inp" type="number" name="pass" id="pass" /> <br />
+						<label for="c-pass">Confirm Password</label> <br />
+						<input class="inp" type="number" name="c-pass" id="c-pass" /> <br>
+						<input type="checkbox" name="checkbox" /> By signing up, you agree
+						to the <br />
+						<a href="./home.html" class="link">Play Term of Service</a> <br />
+						<button class="btn" type="submit"><a href="./home.html">Register </a></button>
+					</form>
+				</div>
+		
+		</main>
+	</body>
+</html>
